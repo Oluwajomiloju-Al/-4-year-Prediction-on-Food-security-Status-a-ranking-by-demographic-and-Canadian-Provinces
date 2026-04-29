@@ -1,0 +1,2 @@
+# -4-year-Prediction-on-Food-security-Status-a-ranking-by-demographic-and-Canadian-Provinces
+This project achieved a 4 year period prediction of food security status across provinces in Canada by utilizing the ARIMA model to capture trends and seasonality , and observe the relationship between features such as average food prices from 2018-2022, against the average monthly spending per demographic across all provinces.
